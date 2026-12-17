@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guide — Proxly</title>
+<meta name="description" content="Step-by-step guides for Proxly: adding servers, rules, groups, DNS and troubleshooting.">
+<meta name="theme-color" content="#0B0C0F">
+<link rel="icon" type="image/png" href="assets/img/icon-256.png">
+<link rel="apple-touch-icon" href="assets/img/icon-256.png">
+<link rel="canonical" href="https://taipham1803.github.io/proxly-releases/guide.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Guide — Proxly">
+<meta property="og:description" content="Step-by-step guides for Proxly: adding servers, rules, groups, DNS and troubleshooting.">
+<meta property="og:image" content="https://taipham1803.github.io/proxly-releases/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/img/icon-256.png" alt="" width="30" height="30">Proxly</a>
+  <ul><li><a href="./#features">Features</a></li><li><a href="./#rules">Rules</a></li><li><a href="./#pricing">Pricing</a></li><li><a href="guide.html">Guide</a></li><li><a href="./#faq">FAQ</a></li></ul>
+  <a class="btn btn-brand js-store" href="#"><span class="js-store-label">Get the app</span></a>
+</div></header>
+<main id="main" class="doc"><h1>Proxly Guide</h1><p>The same step-by-step guides that are built into the app.</p><h2>Getting started</h2><p>Proxly is a client: it connects to proxy servers you already have and routes traffic by rules.</p><div class="guide-step"><b>1</b><p style="margin:0">Get a server link or subscription URL from your provider, or from a server you host.</p></div><div class="guide-step"><b>2</b><p style="margin:0">On Home, tap + and paste it, scan its QR code, or add the subscription URL.</p></div><div class="guide-step"><b>3</b><p style="margin:0">Tap a server to select it, then tap the big power button.</p></div><div class="guide-step"><b>4</b><p style="margin:0">The first time, iOS asks to add a VPN configuration. Tap Allow.</p></div><h2>Adding servers</h2><p>Four ways to add servers, all from the + button on Home.</p><div class="guide-step"><b>1</b><p style="margin:0">Paste: copy an ss://, vmess://, vless://, trojan://, socks5:// or https:// link and tap “Paste link”. Several links at once are fine.</p></div><div class="guide-step"><b>2</b><p style="margin:0">QR code: tap the scan icon and point the camera at the code.</p></div><div class="guide-step"><b>3</b><p style="margin:0">Subscription: paste your provider's URL. Base64 link lists, Clash YAML and sing-box JSON all work.</p></div><div class="guide-step"><b>4</b><p style="margin:0">Manual: pick a protocol and fill in the form. Proxly checks it before saving.</p></div><div class="guide-step"><b>5</b><p style="margin:0">Long-press a server to edit, share as QR, copy its link or delete it.</p></div><h2>Rule, Global and Direct</h2><p>The switch under the power button decides what uses the proxy.</p><div class="guide-step"><b>1</b><p style="margin:0">Rules: your profile's rules decide.</p></div><div class="guide-step"><b>2</b><p style="margin:0">Global: everything goes through the selected server.</p></div><div class="guide-step"><b>3</b><p style="margin:0">Direct: nothing is proxied — useful to compare speed or to log traffic.</p></div><h2>Writing rules</h2><p>Rules are checked from top to bottom; the first match wins.</p><div class="guide-step"><b>1</b><p style="margin:0">Open Rules → Rules and tap + to add one. Pick what to match, a value, and where to send it.</p></div><div class="guide-step"><b>2</b><p style="margin:0">DOMAIN-SUFFIX,google.com,PROXY matches google.com and every subdomain.</p></div><div class="guide-step"><b>3</b><p style="margin:0">IP-CIDR,192.168.0.0/16,DIRECT keeps local addresses off the proxy.</p></div><div class="guide-step"><b>4</b><p style="margin:0">FINAL is the last rule and catches everything else.</p></div><div class="guide-step"><b>5</b><p style="margin:0">Use “Where does it go?” to test any domain, live.</p></div><h2>Proxy groups</h2><p>Groups let a rule use several servers.</p><div class="guide-step"><b>1</b><p style="margin:0">Manual: you choose the server.</p></div><div class="guide-step"><b>2</b><p style="margin:0">Fastest (url-test): Proxly tests all servers regularly and uses the quickest.</p></div><div class="guide-step"><b>3</b><p style="margin:0">Fallback: the first server that works, in order.</p></div><div class="guide-step"><b>4</b><p style="margin:0">Load balance: spreads connections across servers.</p></div><h2>DNS and leaks</h2><p>Proxly answers DNS inside the tunnel so lookups don't go to your network.</p><div class="guide-step"><b>1</b><p style="margin:0">Choose encrypted DNS (DoH or DoT) in Settings → DNS.</p></div><div class="guide-step"><b>2</b><p style="margin:0">Run Activity → DNS leak test while connected; you should only see the DNS provider you chose.</p></div><h2>Troubleshooting</h2><p>When something doesn't work, check these in order.</p><div class="guide-step"><b>1</b><p style="margin:0">Test latency on Home; a dash means the server can't be reached.</p></div><div class="guide-step"><b>2</b><p style="margin:0">Servers marked “Soon” use a protocol not supported yet.</p></div><div class="guide-step"><b>3</b><p style="margin:0">Switch to Global mode; if that works, a rule is sending the site the wrong way.</p></div><div class="guide-step"><b>4</b><p style="margin:0">Games and calls need UDP — enable “UDP falls back to direct”.</p></div></main><footer><div class="wrap">
+  <span>© 2026 Tai Pham · Proxly</span>
+  <nav><a href="guide.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></footer>
+<script src="assets/js/site.js" defer></script>
+</body></html>
